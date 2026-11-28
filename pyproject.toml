@@ -4,14 +4,15 @@ version = "0.1.0"
 description = "Sentiment analysis on United Nations speeches"
 authors = [{ name = "Koen van Gilst", email = "koen@koenvangilst.nl" }]
 dependencies = [
-    "requests>=2.32.3",
+    "requests>=2.34.2",
     "pytesseract>=0.3.13",
-    "pdf2image>=1.17.0",
-    "openai>=1.57.0",
-    "python-dotenv>=1.0.1",
-    "ruff>=0.8.4",
-    "mypy>=1.14.0",
-    "types-requests>=2.32.0.20241016",
+    "pdf2image>=1.17.1",
+    "openai>=3.60.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "ruff>=0.17.6",
+    "mypy>=2.4.1",
+    "types-requests>=2.33.0.20261030",
 ]
 readme = "README.md"
 requires-python = ">= 3.11"

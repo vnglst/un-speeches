@@ -3,8 +3,7 @@ from openai import OpenAI
 
 class LLM:
     def __init__(self, api_key):
-        OpenAI.api_key = api_key
-        self.client = OpenAI()
+        self.client = OpenAI(api_key=api_key)
 
     def generate(
         self,
@@ -16,7 +15,7 @@ class LLM:
     ):
         print(f"Generating response with model {model}")
 
-        response = self.client.beta.chat.completions.parse(
+        response = self.client.chat.completions.parse(
             model=model,
             messages=messages,
             temperature=temperature,
